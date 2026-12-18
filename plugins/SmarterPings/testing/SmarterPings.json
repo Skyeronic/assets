@@ -2,10 +2,10 @@
   "Author": "Joe Swanson",
   "Name": "SmarterPings",
   "InternalName": "SmarterPings",
-  "AssemblyVersion": "0.8.1.0",
+  "AssemblyVersion": "0.8.2.0",
   "Description": "Like SmartPings, but smarter.",
   "ApplicableVersion": "any",
-  "RepoUrl": "https://github.com/Skyeronic/FFXIV-Plugins",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
   "Tags": [
     "smart",
     "ping",
@@ -16,7 +16,7 @@
   "LoadSync": false,
   "CanUnloadAsync": false,
   "LoadPriority": 0,
-  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/FFXIV-Plugins/main/plugins/SmarterPings/icon.png",
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/icon.png",
   "Punchline": "Like SmartPings, but smarter.",
   "AcceptsFeedback": true
 }
