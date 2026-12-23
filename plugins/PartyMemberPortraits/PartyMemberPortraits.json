@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Party Member Portraits",
   "InternalName": "PartyMemberPortraits",
-  "AssemblyVersion": "1.1.1.0",
+  "AssemblyVersion": "1.1.2.0",
   "Description": "Shows your own portrait and portraits for your party members, limited to a whitelist of specific people. Custom images per character (Normal, Hurt, Danger, Combat), optional duty portrait capture, movable light and full party layouts. Client-side only. Settings: /partyportraits",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
