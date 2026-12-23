@@ -52,11 +52,11 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/testing/latest.zip",
-        "TestingAssemblyVersion":  "0.8.4.0",
+        "TestingAssemblyVersion":  "0.8.5.0",
         "TestingDalamudApiLevel":  15,
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  1797986991
+        "LastUpdate":  1797987331
     }
 ]
