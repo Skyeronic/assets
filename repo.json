@@ -27,14 +27,14 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  1798191865
+        "LastUpdate":  1798191866
     },
     {
         "Author":  "Joe Swanson",
-        "Name":  "Party Member Portraits",
-        "InternalName":  "PartyMemberPortraits",
-        "AssemblyVersion":  "1.1.3.0",
-        "Description":  "Shows your own portrait and portraits for your party members, limited to a whitelist of specific people. Custom images per character (Normal, Hurt, Danger, Combat), optional duty portrait capture, movable light and full party layouts. Client-side only. Settings: /partyportraits",
+        "Name":  "KH Party Portraits",
+        "InternalName":  "KHPartyPortraits",
+        "AssemblyVersion":  "1.0.0.0",
+        "Description":  "Shows your own portrait and portraits for your party members, limited to a whitelist of specific people. Custom images per character (Normal, Hurt, Danger, Combat), optional duty portrait capture, movable light and full party layouts. Client-side only. Settings: /khportraits\n\nBased on Kingdom Hearts Party Edition (KHparty-plugin) by Aqua-Forsberg, itself a fork of KingdomHeartsPlugin by Gotest / Arrenton.\n\nThis is the original Party Member Portraits under its own name. For portraits drawn automatically from how everyone looks, use Party Portraits instead.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Skyeronic/assets",
         "Tags":  [
@@ -47,9 +47,40 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/KHPartyPortraits/icon.png",
+        "Punchline":  "Portraits with your own pictures, for the people you choose.",
+        "Changelog":  "1.0.0\n- This is the old Party Member Portraits, now a separate plugin called KH Party Portraits.\n- It copies your settings, whitelist and pictures from the old plugin the first time it starts.\n- The commands are now /khportraits and /khportraitstoggle.\n- Portraits stay behind the game\u0027s windows, like the party list does.\n- Turn off Party Portraits while you use this one, or both will draw.",
+        "AcceptsFeedback":  true,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/KHPartyPortraits/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/KHPartyPortraits/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/KHPartyPortraits/latest.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadCount":  0,
+        "LastUpdate":  1798192174
+    },
+    {
+        "Author":  "Joe Swanson",
+        "Name":  "Party Portraits",
+        "InternalName":  "PartyMemberPortraits",
+        "AssemblyVersion":  "2.0.0.0",
+        "Description":  "Puts a round portrait of everyone in your party on your screen. Each one is drawn by itself from how that person looks at that moment, gear, glamour and mods included, so there are no pictures to collect or crop.\n\n- Portraits react: a hit, Vulnerability Up, Damage Down, a limit break, a raise and a death each have their own look.\n- Three places: on top of the job emblems, beside the party list, or wherever you drag them.\n- Small icons show the job, enmity during a fight, and summons and pets.\n- New portraits are drawn between fights, and finished ones are saved for next time.\n- Draws your whole party, or only the people on your whitelist.\n\nOnly you see the portraits, and nothing is sent through the game. Speed reports, which help make drawing faster, are off unless you turn them on.\n\nCommands: /partyportraits opens the settings, /partyportraitstoggle shows or hides the portraits.",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/Skyeronic/assets",
+        "Tags":  [
+                     "portraits",
+                     "party",
+                     "party list",
+                     "ui"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/icon.png",
-        "Punchline":  "Your portrait and your party\u0027s portraits, for the people you choose.",
-        "Changelog":  "1.1.3\n- The settings window follows Dalamud\u0027s Global Font Scale, so nothing is cut off at large sizes.\n- The right-click menu entries have their own P icon and only show for players.\n\n1.1.2\n- The Open button in the plugin installer opens the settings. It used to hide every portrait.\n- The hint shown when portraits are hidden names the right settings tab.",
+        "Punchline":  "Live portraits of your party, drawn from how everyone looks right now.",
+        "Changelog":  "2.0.0\n- This is a whole new plugin. Portraits are now drawn from how everyone in your party looks right now, mods included.\n- Change your gear, a dye or your whole look, and the portrait follows a few seconds later.\n- The background takes the color of each person\u0027s job icon.\n- They follow your party list: on the job emblems, beside the list, or wherever you drag them.\n- New looks for hits, Vulnerability Up, Damage Down, limit breaks, raises and deaths.\n- Small icons on the portrait show the job, enmity during fights and what someone has summoned. Job icon mods and modded summons show up too. Enmity and summons can be turned off.\n- It shows everyone in your party. You can switch to Whitelist only, and your old whitelist is kept for that.\n- New portraits are drawn between fights, also inside duties. Redraw in combat is a setting, off by default because it can cause a stutter.\n- A thin blue ring shows how far a new portrait is.\n- Finished portraits are saved on your PC, so they are back right away next time. Old ones clear themselves.\n- Portraits stay behind the game\u0027s windows, like the party list does.\n- A small speed log on your PC notes how long drawing takes, without names or mods, and clears itself after two weeks.\n- You can turn on Send speed reports in the Drawing tab to help make drawing faster. It is off unless you tick it, and never sends names, mods or files.\n- Want the old version with your own pictures back? Install KH Party Portraits. It copies your old settings and pictures. Nothing of yours was deleted.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/latest.zip",
@@ -57,7 +88,7 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  1798174181
+        "LastUpdate":  1798194406
     },
     {
         "Author":  "Joe Swanson",
