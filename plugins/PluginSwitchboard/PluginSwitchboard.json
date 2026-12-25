@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Plugin Switchboard",
   "InternalName": "PluginSwitchboard",
-  "AssemblyVersion": "1.0.0.0",
+  "AssemblyVersion": "1.1.0.0",
   "Description": "One list of all your plugins. Switches work even for plugins in several collections, and last until you restart. Open it from the plugin installer's title bar or with /switchboard.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -18,6 +18,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/icon.png",
   "Punchline": "Search, sort and switch all your plugins in one list.",
-  "Changelog": "1.0.0\n- First release. Search, sort and switch all your plugins in one list, even ones in several collections.\n- Sort by Default, ABC, Status or Author, and save an order into a collection for good, with undo.\n- Opens from the new switch icon in the plugin installer's title bar, or in its own window with /switchboard. Press the icon again to go back.\n- One button switches every changed plugin back.",
+  "Changelog": "1.1.0\n- The filter next to Sort is now four buttons with counts: All, On, Off and Temporary (switched until you restart).\n- Open a plugin's details to add it to a collection, take it out, or turn it on or off there. These changes are saved for good.\n- Delete a plugin from its details. It asks first, and keeps the settings unless you tick the box.\n- If a Dalamud update breaks part of the Switchboard, it now tells you in game what is off.\n\n1.0.0\n- First release. Search, sort and switch all your plugins in one list, even ones in several collections.\n- Sort by Default, ABC, Status or Author, and save an order into a collection for good, with undo.\n- Opens from the new switch icon in the plugin installer's title bar, or in its own window with /switchboard. Press the icon again to go back.\n- One button switches every changed plugin back.",
   "AcceptsFeedback": true
 }
