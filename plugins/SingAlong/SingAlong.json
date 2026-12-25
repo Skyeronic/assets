@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Sing Along",
   "InternalName": "SingAlong",
-  "AssemblyVersion": "1.1.0.0",
+  "AssemblyVersion": "1.1.1.0",
   "Description": "Shows the lyrics of the song that is playing and colors each word as it's sung. Put them anywhere, by the party list, or let them float in the world beside you. They hide when your BGM is off, and new lyrics load by themselves. Settings: /singalong\n\nLyrics from Karaoke by Lily: https://github.com/RajahOmen/karaoke-lyrics",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -19,6 +19,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/icon.png",
   "Punchline": "Lyrics for the game's songs, word by word.",
-  "Changelog": "1.1.0\n- New: lyrics in the world. They float beside your character, move along with you, and walls and characters in front hide them.\n- They have their own switch, side and text size in /singalong, and are off at first. The lyrics on your screen can now be switched off too.\n\n1.0.1\n- Songs without lyrics show nothing on screen, also while the settings are open.\n- In instrumental breaks, the next line fades in as the singing gets closer. The dots and the countdown are gone.\n- The settings window has no empty space at the bottom anymore.\n\n1.0.0\n- First release. Lyrics for the song that is playing, with each word colored as it's sung.\n- Drag them anywhere, or keep them by the party list.\n- They hide when Master Volume or BGM is off.\n- New lyrics load by themselves. Lyrics from Karaoke by Lily.",
+  "Changelog": "1.1.1\n- Lyrics in the world: they don't show on the title screen or while an area loads anymore.\n- Lyrics in the world: they stay beside you when the camera is close behind you, instead of jumping to the middle.\n- Lyrics in the world: getting on or off a mount moves them smoothly.\n- When several people sing, the lines don't jump up and down between two verses anymore.\n- A line that is on screen when a song loops doesn't blink anymore, and after a long break the next line fades in from nothing.\n- Less work in every frame, and far fewer downloads.\n\n1.1.0\n- New: lyrics in the world. They float beside your character, move along with you, and walls and characters in front hide them.\n- They have their own switch, side and text size in /singalong, and are off at first. The lyrics on your screen can now be switched off too.\n\n1.0.1\n- Songs without lyrics show nothing on screen, also while the settings are open.\n- In instrumental breaks, the next line fades in as the singing gets closer. The dots and the countdown are gone.\n- The settings window has no empty space at the bottom anymore.\n\n1.0.0\n- First release. Lyrics for the song that is playing, with each word colored as it's sung.\n- Drag them anywhere, or keep them by the party list.\n- They hide when Master Volume or BGM is off.\n- New lyrics load by themselves. Lyrics from Karaoke by Lily.",
   "AcceptsFeedback": true
 }
