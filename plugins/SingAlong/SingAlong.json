@@ -1,0 +1,24 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "Sing Along",
+  "InternalName": "SingAlong",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Shows the lyrics of the song that is playing and colors each word as it's sung. Put them anywhere or by the party list. They hide when your BGM is off, and new lyrics load by themselves. Settings: /singalong\n\nLyrics from Karaoke by Lily: https://github.com/RajahOmen/karaoke-lyrics",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "music",
+    "lyrics",
+    "bgm",
+    "karaoke"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/icon.png",
+  "Punchline": "Lyrics for the game's songs, word by word.",
+  "Changelog": "1.0.0\n- First release. Lyrics for the song that is playing, with each word colored as it's sung.\n- Drag them anywhere, or keep them by the party list.\n- They hide when Master Volume or BGM is off.\n- New lyrics load by themselves. Lyrics from Karaoke by Lily.",
+  "AcceptsFeedback": true
+}
