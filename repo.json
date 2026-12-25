@@ -59,7 +59,9 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  1798219633
-    },
+    },
+
+
     {
         "Author":  "Joe Swanson",
         "Name":  "Party Portraits",
@@ -125,7 +127,7 @@
         "Author":  "Joe Swanson",
         "Name":  "Sing Along",
         "InternalName":  "SingAlong",
-        "AssemblyVersion":  "1.0.0.0",
+        "AssemblyVersion":  "1.0.1.0",
         "Description":  "Shows the lyrics of the song that is playing and colors each word as it\u0027s sung. Put them anywhere or by the party list. They hide when your BGM is off, and new lyrics load by themselves. Settings: /singalong\n\nLyrics from Karaoke by Lily: https://github.com/RajahOmen/karaoke-lyrics",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/Skyeronic/assets",
@@ -142,15 +144,15 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/icon.png",
         "Punchline":  "Lyrics for the game\u0027s songs, word by word.",
-        "Changelog":  "1.0.0\n- First release. Lyrics for the song that is playing, with each word colored as it\u0027s sung.\n- Drag them anywhere, or keep them by the party list.\n- They hide when Master Volume or BGM is off.\n- New lyrics load by themselves. Lyrics from Karaoke by Lily.",
+        "Changelog":  "1.0.1\n- Songs without lyrics show nothing on screen, also while the settings are open.\n- In instrumental breaks, the next line fades in as the singing gets closer. The dots and the countdown are gone.\n- The settings window has no empty space at the bottom anymore.\n\n1.0.0\n- First release. Lyrics for the song that is playing, with each word colored as it\u0027s sung.\n- Drag them anywhere, or keep them by the party list.\n- They hide when Master Volume or BGM is off.\n- New lyrics load by themselves. Lyrics from Karaoke by Lily.",
         "AcceptsFeedback":  true,
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Skyeronic/assets/2381e2c796edc0f713ac05ef26990f6b38318c54/plugins/SingAlong/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Skyeronic/assets/2381e2c796edc0f713ac05ef26990f6b38318c54/plugins/SingAlong/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Skyeronic/assets/2381e2c796edc0f713ac05ef26990f6b38318c54/plugins/SingAlong/latest.zip",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SingAlong/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  1798221780
+        "LastUpdate":  1798222985
     },
     {
         "Author":  "Joe Swanson",
