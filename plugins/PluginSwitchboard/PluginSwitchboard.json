@@ -1,0 +1,23 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "Plugin Switchboard",
+  "InternalName": "PluginSwitchboard",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "One list of all your plugins. Switches work even for plugins in several collections, and last until you restart. Open it from the plugin installer's title bar or with /switchboard.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "plugins",
+    "collections",
+    "manager"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/icon.png",
+  "Punchline": "Search, sort and switch all your plugins in one list.",
+  "Changelog": "1.0.0\n- First release. Search, sort and switch all your plugins in one list, even ones in several collections.\n- Sort by Default, ABC, Status or Author, and save an order into a collection for good, with undo.\n- Opens from the new switch icon in the plugin installer's title bar, or in its own window with /switchboard. Press the icon again to go back.\n- One button switches every changed plugin back.",
+  "AcceptsFeedback": true
+}
