@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Party Member Portraits",
   "InternalName": "PartyMemberPortraits",
-  "AssemblyVersion": "1.1.2.0",
+  "AssemblyVersion": "1.1.3.0",
   "Description": "Shows your own portrait and portraits for your party members, limited to a whitelist of specific people. Custom images per character (Normal, Hurt, Danger, Combat), optional duty portrait capture, movable light and full party layouts. Client-side only. Settings: /partyportraits",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -18,5 +18,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/icon.png",
   "Punchline": "Your portrait and your party's portraits, for the people you choose.",
+  "Changelog": "1.1.3\n- The settings window follows Dalamud's Global Font Scale, so nothing is cut off at large sizes.\n- The right-click menu entries have their own P icon and only show for players.\n\n1.1.2\n- The Open button in the plugin installer opens the settings. It used to hide every portrait.\n- The hint shown when portraits are hidden names the right settings tab.",
   "AcceptsFeedback": true
 }
