@@ -1,0 +1,24 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "Retainer Tune-Up",
+  "InternalName": "RetainerTuneUp",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Runs next to AutoRetainer, which you need as well.\n\n- No more freezes on characters whose cleanup plan is combined with the default plan.\n- A Characters tab in AutoRetainer's window: sort, group and hide your characters, separately for the login list.\n\nIt only changes what you see, not what AutoRetainer does. Settings: /tuneup",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "autoretainer",
+    "retainers",
+    "alts",
+    "sorting"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/RetainerTuneUp/icon.png",
+  "Punchline": "Fixes AutoRetainer's sell list freezes and adds groups and sorting to its lists.",
+  "Changelog": "1.0.0\n- First release.\n- Freeze fix for characters whose cleanup plan is combined with the default plan.\n- New Characters tab at the end of AutoRetainer's window: groups, sorting, and where each character shows.\n- Retainers, Deployables and the login list show your order and groups.\n- Tells you when an AutoRetainer update switches one of these off.",
+  "AcceptsFeedback": true
+}
