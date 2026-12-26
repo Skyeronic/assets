@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Note by Note",
   "InternalName": "NoteByNote",
-  "AssemblyVersion": "1.1.1.0",
+  "AssemblyVersion": "1.2.0.0",
   "Description": "Each press of your key plays the next note of a song, and a colored music note pops up from the bottom of the screen. Comes with two songs, and you can add your own MIDI files. Only you see and hear it. Settings: /notebynote",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -19,6 +19,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/NoteByNote/icon.png",
   "Punchline": "Play a song one note at a time, with one key.",
-  "Changelog": "1.1.1\n- With a key like Ctrl + F, letting go of Ctrl first no longer uses a skill.\n- Picking a key no longer plays a note.\n- Songs with extremely low notes no longer break the window.\n- Some MIDI files that lost notes are now read in full.\n- Saves without holding up the game, and closes faster.\n\n1.1.0\n- The name of your current song shows in the server info bar at the top of the screen. Click it to open the window.\n- You can turn it off in Notes on screen.\n\n1.0.0\n- First release. Each press of your key plays the next note of a song, and a music note pops up.\n- Comes with Cosmasping and Burger Ping, and plays your own MIDI files.\n- Pick the instrument, pitch, note colors, movement, place and size.",
+  "Changelog": "1.2.0\n- When you switch to another song, the one you leave goes back to its beginning. Songs no longer start midway.\n\n1.1.1\n- With a key like Ctrl + F, letting go of Ctrl first no longer uses a skill.\n- Picking a key no longer plays a note.\n- Songs with extremely low notes no longer break the window.\n- Some MIDI files that lost notes are now read in full.\n- Saves without holding up the game, and closes faster.\n\n1.1.0\n- The name of your current song shows in the server info bar at the top of the screen. Click it to open the window.\n- You can turn it off in Notes on screen.\n\n1.0.0\n- First release. Each press of your key plays the next note of a song, and a music note pops up.\n- Comes with Cosmasping and Burger Ping, and plays your own MIDI files.\n- Pick the instrument, pitch, note colors, movement, place and size.",
   "AcceptsFeedback": true
 }
