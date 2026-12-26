@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "Carbon Copy",
   "InternalName": "CarbonCopy",
-  "AssemblyVersion": "1.2.0.0",
+  "AssemblyVersion": "1.2.1.0",
   "Description": "Copies your main's hotbars, macros, keybinds, HUD and other game settings into every alt's own files, so they keep them even without plugins. New alts and later changes follow by themselves.\n\nIt only copies while no character is logged in, so it never slows the game while you play. Settings: /carboncopy",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -19,6 +19,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/CarbonCopy/icon.png",
   "Punchline": "Gives all your alts your main's settings, and keeps them matching.",
-  "Changelog": "1.2.0\n- Real faces instead of initials, for characters that Party Portraits has drawn.\n- Every character has its own line, so you can pick exactly who gets your settings.\n- Unnamed characters show when they were last used, and more of them have a name.\n- New: Clean up, at the bottom left. It lists characters that are probably deleted and moves their settings to the Recycle Bin when you say so.\n\n1.1.0\n- New window: your main and what is copied on the left, your alts on the right, with simpler wording.\n- Tick a box to choose what is copied and who gets it.\n- Auto-Sync is the switch for all your alts, new ones included.\n\n1.0.0\n- First release. Pick your main, and all your alts get its hotbars, HUD, keybinds and other settings in their own files.\n- Copies by itself at the title and character screens, never while you play.\n- One switch for all alts, new ones included, or pick them one by one.\n- Choose which settings to copy. Gear sets and inventory sorting always stay each alt's own.",
+  "Changelog": "1.2.1\n- Clean up now opens inside the window. Press it again to go back to your alts.\n\n1.2.0\n- Real faces instead of initials, for characters that Party Portraits has drawn.\n- Every character has its own line, so you can pick exactly who gets your settings.\n- Unnamed characters show when they were last used, and more of them have a name.\n- New: Clean up, at the bottom left. It lists characters that are probably deleted and moves their settings to the Recycle Bin when you say so.\n\n1.1.0\n- New window: your main and what is copied on the left, your alts on the right, with simpler wording.\n- Tick a box to choose what is copied and who gets it.\n- Auto-Sync is the switch for all your alts, new ones included.\n\n1.0.0\n- First release. Pick your main, and all your alts get its hotbars, HUD, keybinds and other settings in their own files.\n- Copies by itself at the title and character screens, never while you play.\n- One switch for all alts, new ones included, or pick them one by one.\n- Choose which settings to copy. Gear sets and inventory sorting always stay each alt's own.",
   "AcceptsFeedback": true
 }
