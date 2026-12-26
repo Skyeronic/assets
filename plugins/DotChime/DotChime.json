@@ -2,7 +2,7 @@
   "Author": "Joe Swanson",
   "Name": "DoT Chime",
   "InternalName": "DotChime",
-  "AssemblyVersion": "1.0.1.0",
+  "AssemblyVersion": "1.1.0.0",
   "Description": "Plays a game sound when a damage-over-time effect you put on your enemy is about to run out. Every job's DoTs are listed, each with its own switch, warning time and sound. It draws nothing in the game, and only you hear it. Settings: /dotchime",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -18,6 +18,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/DotChime/icon.png",
   "Punchline": "Plays a sound when one of your DoTs is about to run out.",
-  "Changelog": "1.0.1\n- A DoT no longer chimes twice when the game corrects its time by a moment.\n- Stays quiet in every kind of cutscene.\n- Less work for your PC in big fights.\n\n1.0.0\n- First release. Plays a sound when one of your DoTs is about to run out.\n- Every job's DoTs are listed, each with its own on/off switch, warning time, sound and test button. The Bard ones start on.\n- DoTs that run low close together share one sound. A slider sets how close.",
+  "Changelog": "1.1.0\n- /dotchime on and /dotchime off now answer in your chat log. Only you see it.\n\n1.0.1\n- A DoT no longer chimes twice when the game corrects its time by a moment.\n- Stays quiet in every kind of cutscene.\n- Less work for your PC in big fights.\n\n1.0.0\n- First release. Plays a sound when one of your DoTs is about to run out.\n- Every job's DoTs are listed, each with its own on/off switch, warning time, sound and test button. The Bard ones start on.\n- DoTs that run low close together share one sound. A slider sets how close.",
   "AcceptsFeedback": true
 }
