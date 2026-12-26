@@ -186,8 +186,8 @@
     "Author": "Joe Swanson",
     "Name": "Retainer Tune-Up",
     "InternalName": "RetainerTuneUp",
-    "AssemblyVersion": "1.0.1.0",
-    "Description": "Runs next to AutoRetainer, which you need as well.\n\n- No more freezes on characters whose cleanup plan is combined with the default plan.\n- A Characters tab in AutoRetainer's window: sort, group and hide your characters, separately for the login list.\n\nIt only changes what you see, not what AutoRetainer does. Settings: /tuneup",
+    "AssemblyVersion": "1.0.2.0",
+    "Description": "Runs next to AutoRetainer, which you need as well.\n\n- No more freezes on characters whose cleanup plan is combined with the default plan, or when you open Statistics.\n- A Characters tab in AutoRetainer's window: sort, group and hide your characters, separately for the login list.\n\nIt only changes what you see, not what AutoRetainer does. Settings: /tuneup",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Skyeronic/assets",
     "Tags": [
@@ -203,7 +203,7 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/RetainerTuneUp/icon.png",
     "Punchline": "Fixes AutoRetainer's sell list freezes and adds groups and sorting to its lists.",
-    "Changelog": "1.0.1\n- Fixed everything being off right after installing.\n- The warning only says that AutoRetainer changed when it did.\n\n1.0.0\n- First release.\n- Freeze fix for characters whose cleanup plan is combined with the default plan.\n- New Characters tab at the end of AutoRetainer's window: groups, sorting, and where each character shows.\n- Retainers, Deployables and the login list show your order and groups.\n- Tells you when an AutoRetainer update switches one of these off.",
+    "Changelog": "1.0.2\n- Opening AutoRetainer's Statistics tab no longer freezes the game. The numbers appear a moment later.\n\n1.0.1\n- Fixed everything being off right after installing.\n- The warning only says that AutoRetainer changed when it did.\n\n1.0.0\n- First release.\n- Freeze fix for characters whose cleanup plan is combined with the default plan.\n- New Characters tab at the end of AutoRetainer's window: groups, sorting, and where each character shows.\n- Retainers, Deployables and the login list show your order and groups.\n- Tells you when an AutoRetainer update switches one of these off.",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/d16e368efd56182d23acfc12adea37ac4c81e5aa/plugins/RetainerTuneUp/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/d16e368efd56182d23acfc12adea37ac4c81e5aa/plugins/RetainerTuneUp/latest.zip",
@@ -211,7 +211,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798302674
+    "LastUpdate": 1798305991
   },
   {
     "Author": "Joe Swanson",
