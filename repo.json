@@ -187,12 +187,13 @@
     "Author": "Joe Swanson",
     "Name": "Pet Nicknames Plus",
     "InternalName": "PetNicknamesPlus",
-    "AssemblyVersion": "1.1.0.0",
-    "Description": "An add-on for Pet Nicknames. When a minion mod is on in Penumbra, the minion gets the mod's name. When the mod is off, the name goes away again. Names you typed yourself are never touched. Synced friends see the names through Pet Nicknames, as always.\n\nNeeds Penumbra and Pet Nicknames. Settings: /petplus",
+    "AssemblyVersion": "1.2.0.0",
+    "Description": "An add-on for Pet Nicknames. When a mod for a minion or summon is on in Penumbra, it gets the mod's name. When the mod is off, the name goes away again. Names you typed yourself are never touched. Synced friends see the names through Pet Nicknames, as always.\n\nNeeds Penumbra and Pet Nicknames. Settings: /petplus",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Skyeronic/assets",
     "Tags": [
       "minion",
+      "summon",
       "nickname",
       "penumbra",
       "pet nicknames"
@@ -203,16 +204,16 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PetNicknamesPlus/icon.png",
-    "Punchline": "Minions get the name of their mod by themselves.",
-    "Changelog": "1.1.0\n- Mods that only make a minion look nicer, like high-poly versions, can keep the game's name. They move to a folded list, and the window asks when a mod sounds like one.\n- Search, sort and filter your mods.\n- New options: only use names you typed, or start each word with a capital.\n- Click a mod to open it in Penumbra. Reset brings back the mod's own name.\n- A minion whose option is off in the mod no longer gets its name.\n\n1.0.0\n- First release. Any modded minion gets the name of its mod while it's on in Penumbra.\n- Names you typed yourself always stay.\n- Type another name in the settings, or switch a mod off there. Packs that change several minions get their names there.\n- Mod makers: add the tag \"Nickname: Name\" in Penumbra to pick the exact name.",
+    "Punchline": "Modded minions and summons get the name of their mod by themselves.",
+    "Changelog": "1.2.0\n- Modded summons get names too: carbuncles, fairies, egis, the big summons, the Rook Autoturret and the Automaton Queen.\n- A mod for only one carbuncle color names only that one.\n- Summons and minions have their own sections in the window, which you can fold.\n\n1.1.0\n- Mods that only make a minion look nicer, like high-poly versions, can keep the game's name. They move to a folded list, and the window asks when a mod sounds like one.\n- Search, sort and filter your mods.\n- New options: only use names you typed, or start each word with a capital.\n- Click a mod to open it in Penumbra. Reset brings back the mod's own name.\n- A minion whose option is off in the mod no longer gets its name.\n\n1.0.0\n- First release. Any modded minion gets the name of its mod while it's on in Penumbra.\n- Names you typed yourself always stay.\n- Type another name in the settings, or switch a mod off there. Packs that change several minions get their names there.\n- Mod makers: add the tag \"Nickname: Name\" in Penumbra to pick the exact name.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/8f4180dd257a7d3c9506b3447e45adb720aa7c49/plugins/PetNicknamesPlus/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/8f4180dd257a7d3c9506b3447e45adb720aa7c49/plugins/PetNicknamesPlus/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/8f4180dd257a7d3c9506b3447e45adb720aa7c49/plugins/PetNicknamesPlus/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PetNicknamesPlus/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PetNicknamesPlus/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PetNicknamesPlus/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798358384
+    "LastUpdate": 1798374104
   },
   {
     "Author": "Joe Swanson",
