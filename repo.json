@@ -249,8 +249,8 @@
     "Author": "Joe Swanson",
     "Name": "RePlate Plus",
     "InternalName": "RePlatePlus",
-    "AssemblyVersion": "1.1.1.0",
-    "Description": "Save your adventurer plate, your gear sets' portraits and your glamour plates, and sort them into folders. Plates and portraits can be put back whenever you like. This is RePlate by Looneth (MIT) with more in it.\n\n- Captures take only the plate or portrait and cut it out by themselves, at any resolution.\n- Saved glamour plates show the picture, every item and both dyes.\n- Folders and sorting work for everything you save.\n\nYour plates, portraits, pictures and settings from RePlate come over at the first start. Use it instead of RePlate.\n\nCommand: /replateplus, and /replate while RePlate is off.",
+    "AssemblyVersion": "1.2.0.0",
+    "Description": "Save your adventurer plate, your gear sets' portraits and your glamour plates, and sort them into folders. Plates and portraits can be put back whenever you like. This is RePlate by Looneth (MIT) with more in it.\n\n- Saving a plate or portrait takes its picture by itself and cuts it out, at any resolution.\n- Saved glamour plates show the picture, every item and both dyes.\n- Every tab has its own folders, and sorting.\n\nYour plates, portraits, pictures and settings from RePlate come over at the first start. Use it instead of RePlate.\n\nCommand: /replateplus, and /replate while RePlate is off.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Skyeronic/assets",
     "Tags": [
@@ -267,7 +267,7 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/RePlatePlus/icon.png",
     "Punchline": "RePlate, with cleaner captures, saved glamour plates and folders.",
-    "Changelog": "1.1.1\n- Fixed: Capture game view took the whole screen when a plate's decorations reach far out of its frame, such as flowers.\n\n1.1.0\n- Capture game view now takes only the plate or portrait and cuts it out by itself.\n- New Glamour Plates tab: saves the open glamour plate with its picture, items and dyes.\n- \"Copy list\" copies a glamour plate's items and dyes as text.\n- Folders for plates, portraits and glamour plates. Right-click something to move it, or drag it onto a folder.\n- Sort by newest, oldest or name.\n- Backups include glamour plates and folders.\n\n1.0.0\n- First release, based on RePlate 0.6.1.5.\n- Capture game view works on 4K and wider screens.\n- Pictures that are too big are made smaller instead of being refused.\n- Your plates, portraits, pictures and settings from RePlate come over by themselves.",
+    "Changelog": "1.2.0\n- Saving a plate or a portrait now takes its picture by itself.\n- For a portrait, select its gear set in the game's Portraits window.\n- Each tab now has its own folders. Yours stay with what is in them.\n\n1.1.1\n- Fixed: Capture game view took the whole screen when a plate's decorations reach far out of its frame, such as flowers.\n\n1.1.0\n- Capture game view now takes only the plate or portrait and cuts it out by itself.\n- New Glamour Plates tab: saves the open glamour plate with its picture, items and dyes.\n- \"Copy list\" copies a glamour plate's items and dyes as text.\n- Folders for plates, portraits and glamour plates. Right-click something to move it, or drag it onto a folder.\n- Sort by newest, oldest or name.\n- Backups include glamour plates and folders.\n\n1.0.0\n- First release, based on RePlate 0.6.1.5.\n- Capture game view works on 4K and wider screens.\n- Pictures that are too big are made smaller instead of being refused.\n- Your plates, portraits, pictures and settings from RePlate come over by themselves.",
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/b77c5b6c97947ed366725f55ff5696fa81381075/plugins/RePlatePlus/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/b77c5b6c97947ed366725f55ff5696fa81381075/plugins/RePlatePlus/latest.zip",
@@ -275,7 +275,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798373769
+    "LastUpdate": 1798375679
   },
   {
     "Author": "Joe Swanson",
