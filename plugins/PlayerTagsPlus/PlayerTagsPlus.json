@@ -1,0 +1,25 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "Player Tags Plus",
+  "InternalName": "PlayerTagsPlus",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Colors players' names by role or by job, crafters and gatherers included, in the world, in duties and in chat. Every color can be changed, and you can give people tags of your own. Replaces Player Tags: turn that off first. Your colors and custom tags come along by themselves. Only you see any of it. Settings: /tagsplus",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "nameplate",
+    "job",
+    "color",
+    "chat",
+    "tags"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PlayerTagsPlus/icon.png",
+  "Punchline": "Names in the color of their job, on nameplates and in chat. Replaces Player Tags.",
+  "Changelog": "1.0.0\n- First version: names, titles and FC tags in the color of their role or job, in the world, in duties and in chat. PvP can be turned on too.\n- All 33 jobs, crafters and gatherers can have their own color.\n- Job tags like WHM, job icons in chat, and custom tags for people you pick.\n- Your colors and custom tags from Player Tags come along.\n- People you're synced with keep their sync color outside duties, or get job colors if you like.",
+  "AcceptsFeedback": true
+}
