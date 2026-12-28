@@ -400,5 +400,35 @@
     "IsTestingExclusive": false,
     "DownloadCount": 0,
     "LastUpdate": 1798396657
+  },
+  {
+    "Author": "Joe Swanson",
+    "Name": "Update Notes",
+    "InternalName": "UpdateNotes",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "A small card at the side of your screen when an update is ready for one of our plugins you have, with its version, what kind of update it is and a short summary. Click it to update. Only covers the plugins from this repository. Only you see it. All notes and settings: /updatenotes",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Skyeronic/assets",
+    "Tags": [
+      "updates",
+      "changelog",
+      "notifications"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/icon.png",
+    "Punchline": "Tells you when an update of our plugins is ready, and what's in it.",
+    "Changelog": "1.0.0\nSee when our plugins have an update, and what's in it.\n- New: A card when an update is ready, minutes after it comes out. Only for our plugins you have.\n- New: /updatenotes shows the notes of all our plugins you have.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798417165
   }
 ]
