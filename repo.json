@@ -405,7 +405,7 @@
     "Author": "Joe Swanson",
     "Name": "Update Notes",
     "InternalName": "UpdateNotes",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.2.0",
     "Description": "A small card at the side of your screen when an update is ready for one of our plugins you have, with its version, what kind of update it is and a short summary. Click it to update. Only covers the plugins from this repository. Only you see it. All notes and settings: /updatenotes",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Skyeronic/assets",
@@ -421,14 +421,14 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/icon.png",
     "Punchline": "Tells you when an update of our plugins is ready, and what's in it.",
-    "Changelog": "1.0.1\nCards no longer show on black screens\n- Fixed: update cards could stay on top of a black screen. They wait until you see the game again.\n\n1.0.0\nSee when our plugins have an update, and what's in it.\n- New: A card when an update is ready, minutes after it comes out. Only for our plugins you have.\n- New: /updatenotes shows the notes of all our plugins you have.",
+    "Changelog": "1.0.2\nCards now really hide behind black screens\n- Fixed: update cards still showed on black screens, and while the loading picture faded out.\n\n1.0.1\nCards no longer show on black screens\n- Fixed: update cards could stay on top of a black screen. They wait until you see the game again.\n\n1.0.0\nSee when our plugins have an update, and what's in it.\n- New: A card when an update is ready, minutes after it comes out. Only for our plugins you have.\n- New: /updatenotes shows the notes of all our plugins you have.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/e7ad34deae58baa1f306e592d44d915852e2927e/plugins/UpdateNotes/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/e7ad34deae58baa1f306e592d44d915852e2927e/plugins/UpdateNotes/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/e7ad34deae58baa1f306e592d44d915852e2927e/plugins/UpdateNotes/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/UpdateNotes/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798498711
+    "LastUpdate": 1798506311
   }
 ]
