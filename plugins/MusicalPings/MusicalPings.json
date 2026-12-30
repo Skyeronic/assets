@@ -1,0 +1,25 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "MusicalPings",
+  "InternalName": "MusicalPings",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Requires SmarterPings.\n\nEach Musical Ping plays the next note of a tune, and everyone nearby plays along. Pick a tune and an instrument, and follow the rhythm guide.\n\nSettings: /musicalpings",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "ping",
+    "pings",
+    "music",
+    "sound",
+    "fun"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/MusicalPings/icon.png",
+  "Punchline": "Play tunes together, one ping at a time.",
+  "Changelog": "1.0.0\nMusical Pings are now a plugin of their own, on top of SmarterPings\n- New: pick your instrument out of 20, and hear each one first.\n- New: playing together keeps the beat. Someone who pings too early no longer skips the song ahead for everyone.\n- New: the rhythm guide shows the song's name, how far through it you are, and where it starts over.\n- New: three note styles for the guide, and a flash in the ping color of whoever plays.\n- New: turn the music off, or only in duties.\n- Improved: your tune and sound settings from SmarterPings come along.",
+  "AcceptsFeedback": true
+}
