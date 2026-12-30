@@ -1,0 +1,24 @@
+{
+  "Author": "Joe Swanson",
+  "Name": "Party Pooper",
+  "InternalName": "PartyPooper",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "When a synced stranger starts a DJ show, their music, effects and dance are hidden for as long as you like. They stay visible, and only your screen changes.\n\nNeeds Penumbra and a sync plugin, such as PlayerSync or Lightless. Settings: /partypooper",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skyeronic/assets",
+  "Tags": [
+    "dj",
+    "sync",
+    "music",
+    "effects"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyPooper/icon.png",
+  "Punchline": "Hides synced DJs on your screen for a while.",
+  "Changelog": "1.0.0\nHides synced DJs for as long as you like.\n- New: Hides the music, effects and dance of synced DJs.\n- New: Friends, your free company, your party and anyone you pick are never hidden.",
+  "AcceptsFeedback": true
+}
