@@ -64,8 +64,8 @@
     "Author": "Joe Swanson",
     "Name": "MusicalPings",
     "InternalName": "MusicalPings",
-    "AssemblyVersion": "1.0.0.0",
-    "Description": "Requires SmarterPings.\n\nEach Musical Ping plays the next note of a tune, and everyone nearby plays along. Pick a tune and an instrument, and follow the rhythm guide.\n\nSettings: /musicalpings",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Requires SmarterPings.\n\nA rhythm game with pings. Your first Musical Ping starts a song, and each ping in time plays its next note. Friends nearby can join in on their own instruments.\n\nSettings: /musicalpings",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Skyeronic/assets",
     "Tags": [
@@ -82,15 +82,15 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/MusicalPings/icon.png",
     "Punchline": "Play tunes together, one ping at a time.",
-    "Changelog": "1.0.0\nMusical Pings are now a plugin of their own, on top of SmarterPings\n- New: pick your instrument out of 20, and hear each one first.\n- New: playing together keeps the beat. Someone who pings too early no longer skips the song ahead for everyone.\n- New: the rhythm guide shows the song's name, how far through it you are, and where it starts over.\n- New: three note styles for the guide, and a flash in the ping color of whoever plays.\n- New: turn the music off, or only in duties.\n- Improved: your tune and sound settings from SmarterPings come along.",
+    "Changelog": "1.1.0\nMusical Pings become a rhythm game\n- Overhaul: your first ping starts a song, which then keeps its own speed. Pings in time play its notes: Perfect, Good or Miss.\n- Overhaul: the rhythm guide is a stave with real notes. It shows only while you play, and marks where friends hit.\n- Overhaul: new look for the notes in the world.\n- New: friends can join a running song at any time. Whoever started it can stop it.\n- New: Repeat Song, Play Every Note, Beat and Timing in the settings.\n- Improved: you hear your hits sooner.\n- Improved: instruments blend better, and every one is in tune.\n- Improved: Automatic now gives friends instruments that suit each other.\n- Improved: the button at the top right now switches to the SmarterPings window, in the same place.\n\n1.0.0\nMusical Pings are now a plugin of their own, on top of SmarterPings\n- New: pick your instrument out of 20, and hear each one first.\n- New: playing together keeps the beat. Someone who pings too early no longer skips the song ahead for everyone.\n- New: the rhythm guide shows the song's name, how far through it you are, and where it starts over.\n- New: three note styles for the guide, and a flash in the ping color of whoever plays.\n- New: turn the music off, or only in duties.\n- Improved: your tune and sound settings from SmarterPings come along.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/ab5c55e7fe742532e8b0357719ae357719bc99d7/plugins/MusicalPings/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/ab5c55e7fe742532e8b0357719ae357719bc99d7/plugins/MusicalPings/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/ab5c55e7fe742532e8b0357719ae357719bc99d7/plugins/MusicalPings/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/MusicalPings/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/MusicalPings/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/MusicalPings/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798636658
+    "LastUpdate": 1798640600
   },
   {
     "Author": "Joe Swanson",
