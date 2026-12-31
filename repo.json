@@ -330,9 +330,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/98d68e5288888dacbc865ad3d4a4307450a9df7e/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/98d68e5288888dacbc865ad3d4a4307450a9df7e/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/98d68e5288888dacbc865ad3d4a4307450a9df7e/plugins/PluginSwitchboard/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
