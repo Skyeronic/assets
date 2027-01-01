@@ -297,9 +297,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PlayerTagsPlus/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PlayerTagsPlus/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PlayerTagsPlus/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PlayerTagsPlus/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PlayerTagsPlus/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PlayerTagsPlus/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PlayerTagsPlus/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
@@ -330,9 +330,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PluginSwitchboard/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PluginSwitchboard/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PluginSwitchboard/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/8e71da6011c0a7c6ca9490d5c8d7bf248b16f8c8/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PluginSwitchboard/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/26b74a1888a310e7a4bd8d85963f508da7f67e9d/plugins/PluginSwitchboard/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
