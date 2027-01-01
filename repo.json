@@ -227,9 +227,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyPooper/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyPooper/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyPooper/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyPooper/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/PartyPooper/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/PartyPooper/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/PartyPooper/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
@@ -466,9 +466,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/SmarterPings/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/SmarterPings/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/SmarterPings/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/0ea4773778ea7d3e805fabff05bbc8232a8c3411/plugins/SmarterPings/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
