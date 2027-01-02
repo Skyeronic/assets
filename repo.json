@@ -193,9 +193,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/PartyMemberPortraits/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/66d226261ab8b0394745800f35ad4a72f88f953a/plugins/PartyMemberPortraits/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/66d226261ab8b0394745800f35ad4a72f88f953a/plugins/PartyMemberPortraits/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/66d226261ab8b0394745800f35ad4a72f88f953a/plugins/PartyMemberPortraits/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
