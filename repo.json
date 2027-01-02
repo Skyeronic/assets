@@ -237,6 +237,41 @@
   },
   {
     "Author": "Joe Swanson",
+    "Name": "Patchwork",
+    "InternalName": "Patchwork",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Each fix has its own switch.\n\n- Sharp text: text in plugin windows stays crisp at any size, such as at 4K.\n- PlayerTrack: keeps working after you switch to a character in the same zone, instead of slowing down the game. Needs PlayerTrack, and doesn't replace it.\n\nSettings: /patchwork",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Skyeronic/assets",
+    "Tags": [
+      "fixes",
+      "fonts",
+      "text",
+      "4k",
+      "playertrack"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/Patchwork/icon.png",
+    "Punchline": "Small fixes for Dalamud and for other people's plugins.",
+    "Changelog": "1.0.0\nFirst release\n- New: Text in plugin windows is sharp at any size.\n- New: PlayerTrack no longer gets stuck and costs FPS after you switch to a character in the same zone.",
+    "AcceptsFeedback": true,
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/Patchwork/images/1.png"
+    ],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/Patchwork/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/Patchwork/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/Patchwork/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798910604
+  },
+  {
+    "Author": "Joe Swanson",
     "Name": "Pet Nicknames Plus",
     "InternalName": "PetNicknamesPlus",
     "AssemblyVersion": "1.2.9.0",
