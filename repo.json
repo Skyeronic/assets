@@ -126,9 +126,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/NoteByNote/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/NoteByNote/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/NoteByNote/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/NoteByNote/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/dbbd852bb8acf3a1007bf09ab4d51774738251fe/plugins/NoteByNote/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/dbbd852bb8acf3a1007bf09ab4d51774738251fe/plugins/NoteByNote/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/dbbd852bb8acf3a1007bf09ab4d51774738251fe/plugins/NoteByNote/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
