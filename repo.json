@@ -25,9 +25,9 @@
     "ImageUrls": [
       "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/CarbonCopy/images/1.png"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/CarbonCopy/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/CarbonCopy/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/main/plugins/CarbonCopy/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Skyeronic/assets/44061c575e88e7655a0ae6ea6fb97facdd568869/plugins/CarbonCopy/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skyeronic/assets/44061c575e88e7655a0ae6ea6fb97facdd568869/plugins/CarbonCopy/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Skyeronic/assets/44061c575e88e7655a0ae6ea6fb97facdd568869/plugins/CarbonCopy/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
